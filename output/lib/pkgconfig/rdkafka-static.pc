@@ -1,0 +1,10 @@
+prefix=/e/wulianwnag/testkafka/output
+libdir=/e/wulianwnag/testkafka/output/lib
+includedir=/e/wulianwnag/testkafka/output/include
+
+Name: librdkafka-static
+Description: The Apache Kafka C/C++ library (static)
+Version: 2.14.0
+Requires: 
+Cflags: -I${includedir}
+Libs: -L${libdir} ${pc_sysrootdir}${libdir}/librdkafka.a -lm -ldl -lpthread -lrt -lpthread -lrt

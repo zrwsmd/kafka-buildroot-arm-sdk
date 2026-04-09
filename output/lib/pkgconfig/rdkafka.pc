@@ -1,0 +1,11 @@
+prefix=/e/wulianwnag/testkafka/output
+libdir=/e/wulianwnag/testkafka/output/lib
+includedir=/e/wulianwnag/testkafka/output/include
+
+Name: librdkafka
+Description: The Apache Kafka C/C++ library
+Version: 2.14.0
+Requires.private: 
+Cflags: -I${includedir}
+Libs: -L${libdir} -lrdkafka
+Libs.private: -lm -ldl -lpthread -lrt -lpthread -lrt
